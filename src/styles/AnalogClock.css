@@ -1,0 +1,14 @@
+.analog-clock {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.clock-svg {
+  width: 300px;
+  height: 300px;
+  max-width: 100%;
+  filter: drop-shadow(0 4px 16px rgba(0, 0, 0, 0.2));
+}

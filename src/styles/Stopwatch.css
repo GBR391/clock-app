@@ -1,0 +1,73 @@
+.stopwatch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+}
+
+.display {
+  font-size: 56px;
+  font-family: 'Courier New', monospace;
+  letter-spacing: 2px;
+  font-weight: 300;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+}
+
+.controls button {
+  padding: 10px 20px;
+  font-size: 14px;
+}
+
+.laps {
+  width: 100%;
+  margin-top: 15px;
+}
+
+.laps h3 {
+  margin: 0 0 12px;
+  color: var(--text-secondary);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.lap-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.lap-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 6px;
+  font-size: 13px;
+  font-family: 'Courier New', monospace;
+}
+
+.lap-number {
+  color: var(--text-secondary);
+  min-width: 50px;
+}
+
+.lap-split {
+  color: var(--accent);
+  font-weight: 500;
+  margin: 0 12px;
+}
+
+.lap-cumulative {
+  color: var(--text-primary);
+  min-width: 80px;
+  text-align: right;
+}
